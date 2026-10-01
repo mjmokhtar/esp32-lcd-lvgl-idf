@@ -1,3 +1,5 @@
+🇮🇩 Bahasa Indonesia | [🇬🇧 English](README.en.md)
+
 # Fuel Monitoring HMI — GE U18C Locomotive
 
 | Supported Targets | ESP32-S3 |
